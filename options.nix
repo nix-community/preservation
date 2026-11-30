@@ -412,7 +412,7 @@ let
             Specify a list of mount options that should be added to all files and directories
             of this user, for which {option}`how` is set to `bindmount`.
 
-            See also the top level {option}`commonMountOptions` and the invdividual
+            See also the top level {option}`commonMountOptions` and the individual
             {option}`mountOptions` that is available per file / directory.
           '';
         };
@@ -539,7 +539,7 @@ let
             Specify a list of mount options that should be added to all files and directories
             under this preservation prefix, for which {option}`how` is set to `bindmount`.
 
-            See also {option}`commonMountOptions` under {option}`users` and the invdividual
+            See also {option}`commonMountOptions` under {option}`users` and the individual
             {option}`mountOptions` that is available per file / directory.
           '';
         };
